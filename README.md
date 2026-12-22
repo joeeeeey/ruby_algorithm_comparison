@@ -189,3 +189,7 @@ end
 ## TODO LIST
 * 增加其他算法
 
+## 许可证
+
+本项目采用 MITNC-1.0（MIT + NO CLAUDE）许可证，详见 [LICENSE](LICENSE) 文件。
+
